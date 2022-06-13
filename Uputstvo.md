@@ -17,7 +17,8 @@ add-migration initial
 
 update-database
 
-Vratiti sve u prvo bitno stanje i pokrenuti API.
+Vratiti sve u prvobitno stanje i pokrenuti API.
+
 POST metodom ka adresi /api/seed vrši se seedovanje.
 
 ### 2. Način - Skripta
