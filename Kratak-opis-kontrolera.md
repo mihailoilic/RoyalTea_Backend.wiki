@@ -1,4 +1,4 @@
-## Anonimni korisnik:
+## Anonimni korisnici:
 
 ### SeedController
 Inicijalno seedovanje baze
