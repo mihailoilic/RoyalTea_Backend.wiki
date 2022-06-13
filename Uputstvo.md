@@ -1,6 +1,6 @@
 ### !!! Obavezno u Api/appsettings.Development.json izmeniti podatke o konekciji ka SQL serveru u skladu sa lokalnom mašinom i ostaviti parametar MultipleActiveResultSets=true
 
-Ako se projekat pokreće u Debug režimu - prilikom neuspešne validacije podataka prijavljivaće se Unhandled Exception (aplikacija neće pući) zato što to još uvek nije došlo do globalnog exception handlera koji vraća odgovarajući response. U Release režimu ovo radi ispravno.
+Ako se projekat pokreće u Debug režimu - prilikom neuspešne validacije podataka prijavljivaće se Exception (ali aplikacija neće pući i može nastavi sa radom) zato što to još uvek nije došlo do globalnog exception handlera koji vraća odgovarajući response. U Release režimu ovo radi ispravno.
 
 
 # Podeševanje baze podataka
