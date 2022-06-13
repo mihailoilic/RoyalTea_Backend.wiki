@@ -4,7 +4,7 @@ Domen koji aplikacija pokušava da reši je onlajn prodavnica čajeva i propratn
 
 ## Funkcionalnosti
 
-* Dodeljivanje tokena u skladu sa tim koji korisnik se ulogovao, koji definiše njegov identitet i privilegije
+* Dodeljivanje JWT tokena u skladu sa tim koji korisnik se ulogovao, koji definiše njegov identitet i privilegije
 * Korisnici sa inicijalnim privilegijama mogu da dodaju i izmenjuju svoje adrese za isporuku, dodaju proizvode u korpu, kreiraju narudžbine i razgledaju proizvode, kategorije i specifikacije.
 * Korisnik sa privilegijom 31 (za upravljanje svim korisnicima) može da menja podatke o svim korisnicima i dodeljuje im UseCase privilegije
 * Svaki prikaz koji je namenjen da vrati više rezultata - uključuje straničenje i pretragu po ključnim rečima
