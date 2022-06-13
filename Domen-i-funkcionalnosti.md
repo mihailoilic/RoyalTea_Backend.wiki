@@ -9,3 +9,4 @@ Domen koji aplikacija pokušava da reši je onlajn prodavnica čajeva i propratn
 * Korisnik sa privilegijom 31 (za upravljanje svim korisnicima) može da menja podatke o svim korisnicima i dodeljuje im UseCase privilegije
 * Svaki prikaz koji je namenjen da vrati više rezultata - uključuje straničenje i pretragu po ključnim rečima
 * U zavisnosti od privilegija korisnici mogu da menjaju celokupan sadržaj aplikacije (npr. izmena proizvoda, specifikacija, kategorija itd.)
+* Audit Log (odnosno beleženje pristupa korisnika, sa mogućnošću pretraživanja)
