@@ -1,8 +1,11 @@
+### !!! Obavezno u Api/appsettings.Development.json izmeniti podatke o konekciji ka SQL serveru u skladu sa lokalnom mašinom i ostaviti parametar MultipleActiveResultSets=true
+
 ### 1. Način - Migracije i Seeder
 
 U SSMS-u napraviti praznu bazu sa imenom RoyalTea
 
 Unutar DataAccess/AppDbContext zakomentarisati konstruktor koji prihvata parametre, a otkomentarisati konstruktor bez parametara, kao i metod OnConfiguring
+U navedenom metodu izmeniti SQL string za konekciju u skladu sa lokalnim SQL serverom
 ![image](https://user-images.githubusercontent.com/58343482/173419366-d736a617-7c01-4f5f-b3c6-0bfac9938c33.png)
 
 Unutar Api/Extensions/ServiceContainer zakomentarisati jedinu naredbu unutar metoda AddAppDbContext()
